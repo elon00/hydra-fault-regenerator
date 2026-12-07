@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hydra_fault_regenerator_reentrancy_blocked
+#print axioms hydra_fault_regenerator_underpaid_rejected
+#print axioms hydra_fault_regenerator_zero_owner_rejected
+#print axioms hydra_fault_regenerator_mint_preserves_cap
+#print axioms hydra_fault_regenerator_mint_conserves_supply_diff
+end LeanVerify
